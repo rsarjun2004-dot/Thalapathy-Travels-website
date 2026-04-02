@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Thalapathy Travels - Tours</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body {
+  margin:0;
+
+  font-family:'Segoe UI', sans-serif;
+  background:#f4f7fb;
+  line-height:1.6;
+}
+
+:root {
+  --primary:#ff4d6d;
+  --secondary:#5f0f40;
+  --accent:#00f5d4;
+}
+
+/* NAVBAR */
+.navbar {
+  background:linear-gradient(90deg,var(--secondary),#9a031e);
+  padding:15px 30px;
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+
+.logo {
+  color:var(--accent);
+  font-size:1.5rem;
+  font-weight:bold;
+}
+
+.navbar a {
+  color:white;
+  margin-left:25px;
+  text-decoration:none;
+}
+
+/* HERO */
+.hero {
+  position:relative;
+  height:100vh;
+  overflow:hidden;
+}
+
+.hero-video {
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  z-index:-1;
+}
+
+.hero-overlay {
+  position:relative;
+  z-index:1;
+  height:100%;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  color:white;
+  background:rgba(0,0,0,0.45);
+}
+
+.btn-main {
+  background:var(--primary);
+  padding:14px 35px;
+  border-radius:30px;
+  color:white;
+  text-decoration:none;
+  font-weight:600;
+  transition:0.3s;
+}
+.btn-main:hover {
+  background:var(--accent);
+  color:black;
+  transform:translateY(-3px);
+}
+
+.section {
+  padding:100px 20px;
+}
+
+.card-box {
+  background:white;
+  padding:30px;
+  border-radius:15px;
+  transition:0.3s;
+  box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+.card-box:hover {
+  transform:translateY(-8px);
+  box-shadow:0 15px 30px rgba(0,0,0,0.15);
+}
+
+.grid {
+  display:flex;
+  gap:25px;
+  flex-wrap:wrap;
+}
+
+.destination {
+  flex:1;
+  min-width:260px;
+  position:relative;
+  border-radius:15px;
+  overflow:hidden;
+}
+
+.destination img {
+  width:100%;
+  height:260px;
+  object-fit:cover;
+  transition:0.5s;
+}
+.destination:hover img {
+  transform:scale(1.1);
+}
+
+.overlay-text {
+  position:absolute;
+  bottom:20px;
+  left:20px;
+  color:white;
+  font-size:1.6rem;
+  font-weight:bold;
+}
+
+.grid img {
+  width:100%;
+  height:200px;
+  object-fit:cover;
+  border-radius:10px;
+  transition:0.3s;
+}
+.grid img:hover {
+  transform:scale(1.05);
+}
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+  gap:20px;
+}
+
+.testimonial {
+  background:var(--secondary);
+  color:white;
+  padding:25px;
+  border-radius:15px;
+  margin-bottom:20px;
+}
+
+.cta {
+  background:linear-gradient(120deg,var(--primary),#ff9f1c);
+  color:white;
+  text-align:center;
+  padding:80px 20px;
+}
+
+.footer {
+  background:#1a1a2e;
+  color:white;
+  padding:50px 20px;
+}
+
+.footer a {
+  color:#00f5d4;
+  text-decoration:none;
+}
+
+.fade {
+  opacity:0;
+  transform:translateY(30px);
+  transition:1s;
+}
+.fade.show {
+  opacity:1;
+  transform:translateY(0);
+}
+.card-box img {
+  transition:0.3s;
+}
+.card-box:hover img {
+  transform:scale(1.15);
+}
+.scroll-container {
+  display:flex;
+  gap:20px;
+  overflow-x:auto;
+  padding-bottom:10px;
+  scroll-behavior:smooth;
+}
+
+.scroll-container::-webkit-scrollbar {
+  height:8px;
+}
+
+.scroll-container::-webkit-scrollbar-thumb {
+  background:#ff4d6d;
+  border-radius:10px;
+}
+
+.destination {
+  min-width:280px;
+  flex:0 0 auto;
+  position:relative;
+  border-radius:15px;
+  overflow:hidden;
+}
+
+.destination img {
+  width:100%;
+  height:250px;
+  object-fit:cover;
+  transition:0.5s;
+}
+
+.destination:hover img {
+  transform:scale(1.1);
+}
+
+
+
+
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <span class="logo">Thalapathy-Travels</span>
+  <div style="float:right">
+    <a href="#">Home</a>
+    <a href="packages.html">Packages</a>
+  </div>
+</nav>
+
+<section class="hero">
+
+  <video autoplay muted loop playsinline class="hero-video"
+        
+
+    <source src="hero.mp4" type="video/mp4">
+
+  </video>
+
+  <div class="hero-overlay">
+    <h1>Educational Tours for Schools & Colleges Across South India</h1>
+    <p>📍 Based in Tirunelveli | Serving South India</p>
+    <p>Safe • Affordable • Memorable Trips</p>
+
+    <a href="packages.html" class="btn-main mt-3">
+      Plan Your Trip Now
+    </a>
+  </div>
+
+</section>
+<!-- WHY -->
+<section class="section text-center fade">
+  <h2>Why Choose EduTrips?</h2>
+  <div class="row mt-5">
+    <div class="col-md-4 card-box">🚌 Safe Travel</div>
+    <div class="col-md-4 card-box">💰 Affordable</div>
+    <div class="col-md-4 card-box">🌍 Trusted</div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="section text-center fade">
+  <h2>Our Experience</h2>
+  <div class="row mt-5">
+    <div class="col-md-3"><h2 style="color:#ff4d6d;">10+</h2><p>Years</p></div>
+    <div class="col-md-3"><h2 style="color:#ff4d6d;">350+</h2><p>Trips</p></div>
+    <div class="col-md-3"><h2 style="color:#ff4d6d;">8000+</h2><p>Students</p></div>
+    <div class="col-md-3"><h2 style="color:#ff4d6d;">60+</h2><p>Institutions</p></div>
+  </div>
+</section>
+
+<!-- INCLUDED -->
+<section class="section text-center fade">
+  <h2>What’s Included</h2>
+
+  <div class="row mt-5">
+
+    <div class="col-md-3">
+      <div class="card-box">
+        <img src="https://cdn-icons-png.flaticon.com/128/61/61231.png" width="70">
+        <h5 class="mt-3">Transportation</h5>
+        <p>Comfortable buses for safe travel</p>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card-box">
+        <img src="https://cdn-icons-png.flaticon.com/128/139/139899.png" width="70">
+        <h5 class="mt-3">Accommodation</h5>
+        <p>Clean and safe hotel stays</p>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card-box">
+        <img src="https://cdn-icons-png.flaticon.com/128/1046/1046784.png" width="70">
+        <h5 class="mt-3">Food</h5>
+        <p>Healthy and hygienic meals</p>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card-box">
+        <img src="https://cdn-icons-png.flaticon.com/128/1995/1995574.png" width="70">
+        <h5 class="mt-3">Tour Guide</h5>
+        <p>Experienced coordinators</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- DESTINATIONS -->
+<section class="section fade">
+  <h2 class="text-center mb-5">Top Destinations</h2>
+
+  <div class="scroll-container">
+
+    <div class="destination">
+      <img src="https://images.unsplash.com/photo-1655546454267-f367a6be0c54?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fG9vdHklMjB0b3VyaXNtfGVufDB8fDB8fHww">
+      <div class="overlay-text">Ooty</div>
+    </div>
+
+    <div class="destination">
+      <img src="https://images.unsplash.com/photo-1622308644420-b20142dc993c">
+      <div class="overlay-text">Kodaikanal</div>
+    </div>
+
+    <div class="destination">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+      <div class="overlay-text">Kerala</div>
+    </div>
+
+    <div class="destination">
+      <img src="https://images.unsplash.com/photo-1580655653885-65763b2597d0">
+      <div class="overlay-text">Mysore</div>
+    </div>
+
+    <div class="destination">
+      <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944">
+      <div class="overlay-text">Coorg</div>
+    </div>
+
+    <div class="destination">
+      <img src="https://media.istockphoto.com/id/1188450827/photo/colorful-houses-in-hill-station-tourism-yercaud-in-tamil-nadu-india.webp?a=1&b=1&s=612x612&w=0&k=20&c=96OWQoh-iZA8rCidJCPCzkoxGLYXe0gZOjHKUJTryuM=">
+      <div class="overlay-text">Yercaud</div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- GALLERY -->
+<section class="section fade">
+  <h2 class="text-center mb-5">Trip Highlights</h2>
+  <div class="grid">
+    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470">
+    <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff">
+    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+    <img src="https://images.unsplash.com/photo-1593693397690-362cb9666fc2">
+  </div>
+</section>
+
+<!-- HOW -->
+<section class="section text-center fade">
+  <h2>How It Works</h2>
+  <div class="row mt-5">
+    <div class="col-md-4">1️⃣ Choose Destination</div>
+    <div class="col-md-4">2️⃣ Request Quote</div>
+    <div class="col-md-4">3️⃣ Travel</div>
+  </div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section class="section text-center fade">
+  <h2>Testimonials</h2>
+  <div class="row mt-4">
+    <div class="col-md-6 testimonial">"Smooth coordination and safe travel."</div>
+    <div class="col-md-6 testimonial">"Very professional and budget friendly."</div>
+  </div>
+</section>
+
+<!-- RATING -->
+<section class="section text-center fade">
+  <h2>Customer Rating</h2>
+  <h3 style="color:#ff4d6d;">⭐⭐⭐⭐⭐ 4.8/5</h3>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <h2>Ready to Plan Your Trip?</h2>
+  <a href="packages.html" class="btn btn-light">Get Free Quote</a>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4"><h5>EduTrips</h5><p>Educational tours across South India</p></div>
+      <div class="col-md-4"><h5>Contact</h5><p>Email: ThalapathyTravels@gmail.com</p><p>Phone: +91 9876543210</p></div>
+      <div class="col-md-4"><h5>Links</h5><a href="#">Home</a><br><a href="packages.html">Packages</a></div>
+    </div>
+    <hr>
+    <p class="text-center">© 2026 Thalapathy-Travels</p>
+  </div>
+</footer>
+
+<!-- FLOAT -->
+<a href="tel:+919876543210" style="position:fixed;bottom:20px;right:20px;background:#ff4d6d;color:white;padding:15px;border-radius:50%;">📞</a>
+<a href="https://wa.me/919876543210" style="position:fixed;bottom:80px;right:20px;background:#25D366;color:white;padding:15px;border-radius:50%;">💬</a>
+
+<script>
+const observer = new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){ e.target.classList.add("show"); }
+  });
+});
+document.querySelectorAll(".fade").forEach(el=>observer.observe(el));
+</script>
+<script>
+function scrollLeft() {
+  document.querySelector('.scroll-container').scrollBy({
+    left: -300,
+    behavior: 'smooth'
+  });
+}
+
+function scrollRight() {
+  document.querySelector('.scroll-container').scrollBy({
+    left: 300,
+    behavior: 'smooth'
+  });
+}
+</script>
+
+</body>
+</html>
